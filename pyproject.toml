@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alphatensor-repro"
+version = "0.1.0"
+description = "Small-scale AlphaTensor reproduction for matrix multiplication."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.20"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
