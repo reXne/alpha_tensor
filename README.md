@@ -10,6 +10,8 @@ This repository contains a runnable, small-scale reproduction of the core AlphaT
 - finish with a stronger beam-search solver guided by MCTS, heuristics, and expert prefixes,
 - compare discovered factorizations against known baselines.
 
+For a detailed guide in Spanish covering the math, the repository design, and the current reproducible results, see [GUIA.md](GUIA.md).
+
 The implementation is intentionally lightweight:
 
 - pure Python + NumPy,
